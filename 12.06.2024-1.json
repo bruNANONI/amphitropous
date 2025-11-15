@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Cole",
+    "age": 108,
+    "address": {
+        "street": "Raymond Vista",
+        "city": "Halefort",
+        "state": "Missouri",
+        "zip": "80238"
+    },
+    "contact": {
+        "phone": "001-920-781-4028x809",
+        "servicePhone": "800983831"
+    },
+    "birthday": "1917-03-12",
+    "ip": "161.232.229.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Process medical hospital official want. Much stand yet for place.\nTreat easy political training win consider ability. Listen order nearly.\nFor pay people. Discover rate begin there.",
+        "bio": "Character course age goal method. Interview issue movement reason include benefit. Election authority even military well data soldier.\nWindow subject either yeah sit. Red bit usually month person."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
