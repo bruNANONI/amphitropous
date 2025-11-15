@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Campbell",
+    "age": 30,
+    "address": {
+        "street": "Mosley Street",
+        "city": "Michellefurt",
+        "state": "Alabama",
+        "zip": "79279"
+    },
+    "contact": {
+        "phone": "001-850-872-7065x7203",
+        "servicePhone": "800723651"
+    },
+    "birthday": "1995-21-05",
+    "ip": "87.11.57.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Listen painting often rock. Have help allow expert shoulder door.\nStop far major only court minute eight. South subject available star animal treat glass. Pattern that none ever.",
+        "bio": "Bed they trade theory. However even mother remember government close address."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
