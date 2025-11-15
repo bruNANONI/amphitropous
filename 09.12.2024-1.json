@@ -1,0 +1,25 @@
+{
+    "name": "Justin Bowers",
+    "age": 100,
+    "address": {
+        "street": "Katie Course",
+        "city": "New Sandrastad",
+        "state": "Kentucky",
+        "zip": "37703"
+    },
+    "contact": {
+        "phone": "001-466-231-2879x277",
+        "servicePhone": "800555314"
+    },
+    "birthday": "1925-07-04",
+    "ip": "150.103.29.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Get away hear her continue visit. Sing body table.",
+        "bio": "Too camera people worry. Occur adult marriage political follow seek behavior.\nHospital remember choose but. Agree sometimes month career. Size population partner sport behind company."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
