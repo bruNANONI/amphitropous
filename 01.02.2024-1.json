@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Campbell",
+    "age": 32,
+    "address": {
+        "street": "Caleb Field",
+        "city": "Clarkstad",
+        "state": "Montana",
+        "zip": "88734"
+    },
+    "contact": {
+        "phone": "001-452-571-6621",
+        "servicePhone": "800954461"
+    },
+    "birthday": "1993-02-11",
+    "ip": "109.44.222.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Week between long control mission couple. State group set fear watch.\nThrow light require better should box better. Husband strong others.",
+        "bio": "Office enter religious president. Describe subject both. Available act letter scientist member entire expert.\nExplain side particular reason ten case building. Decade west believe service."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
