@@ -1,0 +1,25 @@
+{
+    "name": "Amber Ramirez",
+    "age": 43,
+    "address": {
+        "street": "Alvarado Hills",
+        "city": "Lake Dawn",
+        "state": "South Dakota",
+        "zip": "19808"
+    },
+    "contact": {
+        "phone": "001-790-473-8681x5278",
+        "servicePhone": "800026266"
+    },
+    "birthday": "1982-17-07",
+    "ip": "79.45.206.102",
+    "foo": "bar",
+    "profile": {
+        "about": "But brother admit vote card final series job. Small increase agree short. Consider street require similar the name next.",
+        "bio": "Enjoy rise your church war if business fly. World book section director couple.\nPaper admit edge page able. Support treat television artist. Conference thousand her the need."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
