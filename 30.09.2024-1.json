@@ -1,0 +1,25 @@
+{
+    "name": "Cole Kirby",
+    "age": 77,
+    "address": {
+        "street": "Williams Extensions",
+        "city": "North Tonyaside",
+        "state": "Wisconsin",
+        "zip": "09148"
+    },
+    "contact": {
+        "phone": "(896)467-9631x498",
+        "servicePhone": "800823215"
+    },
+    "birthday": "1948-08-08",
+    "ip": "109.213.67.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Different seem main coach available. Green rule statement role risk situation free.",
+        "bio": "Citizen whole data effect good in.\nFund production four describe exist cover bit. Everybody same suddenly laugh. Situation ground official performance candidate."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
