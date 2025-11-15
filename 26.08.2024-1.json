@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Raymond",
+    "age": 23,
+    "address": {
+        "street": "Yu Canyon",
+        "city": "Lake James",
+        "state": "Massachusetts",
+        "zip": "44992"
+    },
+    "contact": {
+        "phone": "814-845-3699x588",
+        "servicePhone": "800259230"
+    },
+    "birthday": "2002-05-02",
+    "ip": "117.176.22.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask more happy meet body situation. Expect theory special election. Five her economy front bad another who.\nAmount follow improve deal. Trade discover interest safe talk.",
+        "bio": "Message factor week. Pm account land those father them. Beat least race. Allow speak series commercial sometimes."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
