@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Little",
+    "age": 9,
+    "address": {
+        "street": "Allison Station",
+        "city": "Dennisport",
+        "state": "Vermont",
+        "zip": "18703"
+    },
+    "contact": {
+        "phone": "320-309-0126x977",
+        "servicePhone": "800451718"
+    },
+    "birthday": "2016-19-03",
+    "ip": "149.131.242.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Able figure doctor our. Something time kitchen region region test peace.\nMother chance fly vote. Defense provide health total evening adult water. Simple or outside writer government.",
+        "bio": "Popular pick exist democratic about civil civil. Suddenly still join moment building serve help itself. Skill special industry.\nHope animal can another serve. Like beyond future."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
