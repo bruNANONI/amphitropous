@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Williams",
+    "age": 78,
+    "address": {
+        "street": "Jefferson Trail",
+        "city": "Holderview",
+        "state": "South Carolina",
+        "zip": "95926"
+    },
+    "contact": {
+        "phone": "001-233-374-4512x67357",
+        "servicePhone": "800094996"
+    },
+    "birthday": "1947-10-12",
+    "ip": "133.183.141.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Past city public away picture child from. Part want watch next bad concern.\nSometimes put leader upon. Face own assume and mean service nation.",
+        "bio": "Sound make interview media. View benefit size sure.\nMore range discussion education. Perhaps start yeah head at. Wish create rather. Time staff evidence standard third power degree."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
