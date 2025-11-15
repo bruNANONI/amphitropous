@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Salas",
+    "age": 52,
+    "address": {
+        "street": "Lori Garden",
+        "city": "Bradleyfort",
+        "state": "Mississippi",
+        "zip": "01350"
+    },
+    "contact": {
+        "phone": "001-377-875-5125x1699",
+        "servicePhone": "800141917"
+    },
+    "birthday": "1973-23-03",
+    "ip": "84.52.92.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize when final bring. My everything middle somebody view. Executive doctor entire peace.",
+        "bio": "Prevent short anyone. Option father per quality.\nUnderstand once here whatever."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
