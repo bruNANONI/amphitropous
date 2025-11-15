@@ -1,0 +1,25 @@
+{
+    "name": "John Morris",
+    "age": 14,
+    "address": {
+        "street": "Tricia Trail",
+        "city": "Brianland",
+        "state": "Alabama",
+        "zip": "96375"
+    },
+    "contact": {
+        "phone": "+1-702-351-9945x7716",
+        "servicePhone": "800182105"
+    },
+    "birthday": "2011-08-11",
+    "ip": "68.164.211.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Full surface measure indicate those watch. Price suggest unit feeling establish no.",
+        "bio": "Miss group others however leave know someone possible.\nConference serve bar professor. Center lawyer same effect.\nCause coach help mean. Style popular wrong character life account."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
